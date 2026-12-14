@@ -1,0 +1,294 @@
+
+/* =====================================
+   ABOUT LARAS MELAYU
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #F5EFDF;
+    color: #403B30;
+}
+
+/* TENTANG KAMI */
+
+.about-introduction {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 40px 9%;
+    background-color: #EFE5D1;
+}
+
+.introduction-image {
+    flex: 0 0 42%;
+}
+
+.introduction-image img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.introduction-text {
+    flex: 1;
+}
+
+.about-eyebrow {
+    color: #92794F;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.introduction-text h1 {
+    color: #35442F;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.introduction-text p {
+    color: #716B5F;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* VISI DAN MISI */
+
+.vision-section {
+    padding: 30px 9%;
+    text-align: center;
+    background-color: #F8F5EC;
+}
+
+.vision-section h2,
+.values-section h2,
+.story-section h2 {
+    color: #35442F;
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+.vision-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.vision-card {
+    padding: 22px;
+    background-color: #E9E9DF;
+    border-radius: 12px;
+}
+
+.vision-card h3 {
+    color: #526B4D;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.vision-card p {
+    color: #716B5F;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* NILAI KAMI */
+
+.values-section {
+    padding: 30px 9%;
+    text-align: center;
+    background-color: #F5EFDF;
+}
+
+.values-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.value-card {
+    padding: 22px 15px;
+    background-color: #E9E9DF;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-4px);
+}
+
+.value-icon {
+    color: #92794F;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.value-card h3 {
+    color: #35442F;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.value-card p {
+    color: #716B5F;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* DIBALIK SETIAP KARYA */
+
+.story-section {
+    padding: 30px 9%;
+    text-align: center;
+    background-color: #F8F5EC;
+}
+
+.story-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.story-card {
+    background-color: #E9E9DF;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.story-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.story-card p {
+    color: #526B4D;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 12px 5px 5px;
+}
+
+/* AJAKAN BERGABUNG */
+
+.join-section {
+    padding: 30px 9%;
+    text-align: center;
+    background-color: #E9E9DF;
+}
+
+.join-section h2 {
+    color: #35442F;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.join-section p {
+    color: #716B5F;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.join-button {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #526B4D;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.join-button:hover {
+    background-color: #35442F;
+}
+
+/* BINGUNG MEMILIH PRODUK */
+
+.about-contact-cta {
+    padding: 25px 9%;
+    text-align: center;
+    background-color: #E8E5DA;
+    border-top: 1px solid #D2CABC;
+}
+
+.about-contact-cta h2 {
+    color: #35442F;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.about-contact-cta p {
+    color: #716B5F;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.about-contact-cta a {
+    display: inline-block;
+    padding: 9px 24px;
+    background-color: #526B4D;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 800px) {
+    .about-introduction {
+        padding: 35px 6%;
+        gap: 20px;
+    }
+
+    .introduction-text h1 {
+        font-size: 24px;
+    }
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 600px) {
+
+    .about-introduction {
+        flex-direction: column;
+        padding: 30px 6%;
+    }
+
+    .introduction-image {
+        width: 100%;
+    }
+
+    .introduction-image img {
+        height: 190px;
+    }
+
+    .introduction-text {
+        text-align: center;
+    }
+
+    .vision-container,
+    .values-container,
+    .story-container {
+        grid-template-columns: 1fr;
+    }
+
+    .vision-section,
+    .values-section,
+    .story-section {
+        padding: 28px 6%;
+    }
+
+    .story-card img {
+        height: 190px;
+    }
+}

@@ -1,0 +1,366 @@
+
+/* =====================================
+   HOME LARAS MELAYU
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #F5EFDF;
+    color: #403B30;
+}
+
+main {
+    width: 100%;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 65px 8%;
+    background-color: #EFE5D1;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.eyebrow {
+    color: #92794F;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    color: #35442F;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 450px;
+    color: #6B6457;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* BUTTON */
+
+.btn-primary {
+    display: inline-block;
+    padding: 13px 27px;
+    background-color: #526B4D;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #35442F;
+}
+
+/* =====================================
+   KEUNGGULAN
+===================================== */
+
+.advantages {
+    padding: 55px 8%;
+    text-align: center;
+    background-color: #F8F5EC;
+}
+
+.advantages h2 {
+    color: #35442F;
+    font-size: 29px;
+    margin-bottom: 35px;
+}
+
+.advantage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.advantage-card {
+    padding: 30px 20px;
+    background-color: #E9E9DF;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.advantage-card:hover {
+    transform: translateY(-5px);
+}
+
+.advantage-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.advantage-card h3 {
+    color: #40543C;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.advantage-card p {
+    color: #716B5F;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   KATEGORI PRODUK
+===================================== */
+
+.categories {
+    padding: 55px 8%;
+    background-color: #F5EFDF;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    color: #35442F;
+    font-size: 29px;
+}
+
+.section-heading a {
+    color: #92794F;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.section-heading a:hover {
+    color: #35442F;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    padding: 30px 15px;
+    background-color: #E9E9DF;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    color: #40543C;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    background-color: #DDE3D5;
+    transform: translateY(-5px);
+}
+
+.category-card span {
+    display: block;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.category-card p {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* =====================================
+   PRODUK PILIHAN
+===================================== */
+
+.featured {
+    padding: 55px 8%;
+    background-color: #F8F5EC;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5DDCC;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+.product-card img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 18px;
+}
+
+.product-info h3 {
+    color: #35442F;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: #92794F;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.buy-btn {
+    display: inline-block;
+    padding: 9px 20px;
+    background-color: #526B4D;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background-color: #35442F;
+}
+
+/* =====================================
+   BINGUNG MEMILIH PRODUK
+===================================== */
+
+.help-section {
+    padding: 55px 8%;
+    text-align: center;
+    background-color: #E9E9DF;
+}
+
+.help-section h2 {
+    color: #35442F;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.help-section p {
+    color: #716B5F;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .hero {
+        padding: 50px 5%;
+        gap: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .category-grid,
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =====================================
+   RESPONSIVE HP
+===================================== */
+
+@media (max-width: 600px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image img {
+        height: 230px;
+    }
+
+    .advantage-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-grid,
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product-card img {
+        height: 145px;
+    }
+
+    .section-heading h2,
+    .advantages h2 {
+        font-size: 22px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+
+    .product-info h3 {
+        font-size: 13px;
+    }
+
+    .help-section h2 {
+        font-size: 23px;
+    }
+}

@@ -1,0 +1,404 @@
+
+/* =====================================
+   SHOP LARAS MELAYU
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #F5EFDF;
+    color: #403B30;
+}
+
+/* HERO SHOP */
+
+.shop-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 45px 8%;
+    background-color: #EFE5D1;
+}
+
+.shop-hero-content {
+    flex: 1;
+}
+
+.shop-eyebrow {
+    color: #92794F;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.shop-hero-content h1 {
+    color: #35442F;
+    font-size: 38px;
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+
+.shop-hero-content p {
+    color: #716B5F;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.shop-hero-image {
+    flex: 1;
+}
+
+.shop-hero-image img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* SEARCH DAN FILTER */
+
+.shop-tools {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    padding: 30px 8% 20px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 16px;
+    width: 250px;
+    background-color: #FFFFFF;
+    border: 1px solid #DED3BD;
+    border-radius: 25px;
+}
+
+.search-box i {
+    color: #77715F;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+}
+
+.category-filter {
+    padding: 11px 15px;
+    border: 1px solid #DED3BD;
+    border-radius: 25px;
+    background-color: #FFFFFF;
+    color: #555449;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+/* PRODUK */
+
+.shop-products {
+    padding: 20px 8% 45px;
+}
+
+.shop-product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.shop-product-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5DDCC;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.shop-product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0,0,0,0.08);
+}
+
+.shop-product-card img {
+    width: 100%;
+    height: 190px;
+    display: block;
+    object-fit: cover;
+}
+
+.shop-product-info {
+    padding: 15px;
+}
+
+.shop-product-info span {
+    color: #92794F;
+    font-size: 11px;
+}
+
+.shop-product-info h3 {
+    color: #35442F;
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.shop-product-info p {
+    color: #806B45;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 13px;
+}
+
+.shop-buy-btn {
+    display: inline-block;
+    padding: 8px 18px;
+    background-color: #526B4D;
+    color: #FFFFFF;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.shop-buy-btn:hover {
+    background-color: #35442F;
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px 8%;
+    background-color: #E9E9DF;
+    border-top: 1px solid #D8D2C4;
+}
+
+.newsletter-text {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.newsletter-text > i {
+    font-size: 28px;
+    color: #526B4D;
+}
+
+.newsletter-text h3 {
+    color: #35442F;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.newsletter-text p {
+    color: #716B5F;
+    font-size: 12px;
+}
+
+.newsletter-button {
+    padding: 10px 25px;
+    background-color: #526B4D;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* BINGUNG MEMILIH */
+
+.shop-help {
+    padding: 30px 8%;
+    text-align: center;
+    background-color: #E8E5DA;
+    border-top: 1px solid #D2CABC;
+}
+
+.shop-help h2 {
+    color: #35442F;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.shop-help p {
+    color: #716B5F;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.shop-help a {
+    display: inline-block;
+    padding: 9px 25px;
+    background-color: #526B4D;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 800px) {
+    .shop-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shop-hero-content h1 {
+        font-size: 30px;
+    }
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 600px) {
+    .shop-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 6%;
+    }
+
+    .shop-hero-content h1 {
+        font-size: 29px;
+    }
+
+    .shop-hero-image img {
+        height: 190px;
+    }
+
+    .shop-tools {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 25px 6%;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .shop-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .shop-products {
+        padding: 10px 6% 35px;
+    }
+
+    .shop-product-card img {
+        height: 130px;
+    }
+
+    .shop-product-info {
+        padding: 10px;
+    }
+
+    .shop-product-info h3 {
+        font-size: 13px;
+    }
+
+    .newsletter {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 6%;
+    }
+
+    .newsletter-button {
+        align-self: stretch;
+        text-align: center;
+    }
+}
+
+/* SEARCH DAN FILTER KATEGORI */
+
+.shop-filter {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 8%;
+    background-color: #F5EFDF;
+}
+
+/* KOTAK PENCARIAN */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 280px;
+    padding: 12px 18px;
+    background-color: #F8F9F8;
+    border: 1px solid #D8D8D0;
+    border-radius: 30px;
+}
+
+.search-box i {
+    color: #526B4D;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: Georgia, serif;
+    font-size: 14px;
+}
+
+/* DROPDOWN KATEGORI */
+
+.category-filter select {
+    width: 250px;
+    padding: 13px 18px;
+    background-color: #F8F9F8;
+    color: #403B30;
+    border: 1px solid #D8D8D0;
+    border-radius: 30px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+}
+
+.category-filter select:focus {
+    border-color: #526B4D;
+}
+
+.category-filter option {
+    background-color: #F8F9F8;
+    color: #403B30;
+    padding: 12px;
+}
+
+/* TAMPILAN HP */
+
+@media (max-width: 600px) {
+    .shop-filter {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 6%;
+        gap: 12px;
+    }
+
+    .search-box,
+    .category-filter select {
+        width: 100%;
+    }
+}
+.empty-message {
+    width: 100%;
+    text-align: center;
+    padding: 30px;
+    color: #526B4D;
+    font-size: 15px;
+}

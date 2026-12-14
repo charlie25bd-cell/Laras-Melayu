@@ -1,0 +1,101 @@
+
+/* =====================================
+   FOOTER LARAS MELAYU - FIGMA STYLE
+===================================== */
+
+.footer {
+    width: 100%;
+    padding: 28px 9%;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    align-items: start;
+    gap: 35px;
+
+    background-color: #E8E5DA;
+    color: #3F4038;
+
+    border-top: 1px solid #CFC8B8;
+}
+
+/* KOLOM FOOTER */
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+}
+
+/* LOGO */
+
+.footer-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.footer-column p {
+    color: #555449;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* JUDUL */
+
+.footer-column h3 {
+    color: #34382E;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+/* LINK */
+
+.footer-column > a {
+    color: #555449;
+    font-size: 12px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-column > a:hover {
+    color: #9B8050;
+}
+
+/* SOSIAL MEDIA */
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.social-icons a {
+    color: #353B35;
+    font-size: 21px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #A18450;
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 600px) {
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        padding: 25px 6%;
+        gap: 25px;
+    }
+
+    .footer-column:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .footer-logo {
+        width: 48px;
+        height: 48px;
+    }
+}
